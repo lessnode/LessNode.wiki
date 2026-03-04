@@ -130,11 +130,11 @@ When **image nodes** are selected:
 | Shortcut | Action |
 |----------|--------|
 | Z | Zoom to original resolution |
-| R | Red channel preview |
-| G | Green channel preview |
-| B | Blue channel preview |
-| A | Alpha channel preview |
-| N | Normal view (reset channel preview) |
+| Alt+R | Red channel preview |
+| Alt+G | Green channel preview |
+| Alt+B | Blue channel preview |
+| Alt+A | Alpha channel preview |
+| Alt+N | Normal view (reset channel preview) |
 | Ctrl+R | Reset image size |
 | Space | Toggle image comparison (requires a compare image) |
 
